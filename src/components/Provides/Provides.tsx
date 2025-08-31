@@ -20,14 +20,6 @@ export default function Provides() {
               Такі комплекси встановлюються в супермаркетах, ТРЦ, бізнес
               центрах, вокзалах та в житлових комплексах.
             </li>
-            <li className="tracking-[0.02em] 3xl:tracking-[0.07em] 1xl:tracking-normal lg:max-w-114 1xl:max-w-[440px] 3xl:max-w-[544px] 4xl:max-w-[732px] order-3">
-              Такі комплекси встановлюються в супермаркетах, ТРЦ, бізнес
-              центрах, вокзалах та в житлових комплексах.
-            </li>
-            <li className="tracking-[0.02em] 3xl:tracking-[0.07em] 1xl:tracking-normal lg:max-w-114 1xl:max-w-[440px] 3xl:max-w-[544px] 4xl:max-w-[732px] order-3">
-              Такі комплекси встановлюються в супермаркетах, ТРЦ, бізнес
-              центрах, вокзалах та в житлових комплексах.
-            </li>
           </ul>
 
           <ul className="flex flex-col text-mercury-white font-semibold gap-y-6 xs:gap-y-10.5 lg:flex-row lg:flex-wrap lg:gap-x-1.5 1xl:gap-y-16 1xl:gap-x-3 3xl:gap-x-6 xs:text-lg/[156%] 1xl:font-bold 1xl:text-[22px]/[127%] 4xl:text-[28px]/[136%]">
