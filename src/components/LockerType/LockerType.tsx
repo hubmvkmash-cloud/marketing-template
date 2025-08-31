@@ -19,7 +19,7 @@ const LockerType = () => {
             <div className="xs:max-w-[520px] xs:aspect-[520/352] mb-18 lg:max-w-[460px] lg:col-start-2 lg:row-span-2 1xl:mb-0 1xl:max-w-[674px] 3xl:max-w-[760px] 3xl:aspect-[760/552] 4xl:max-w-[844px]">
               <img
                 alt="picture"
-                src="/images/modules-desktop/teplo-1x.webp"
+                src="https://cdn.builder.io/api/v1/image/assets%2F72ae2a4d99034a3aa7809f652e4e761b%2Fb3a628d34abf4d8099d1c415402ec041"
                 className="w-full h-full object-cover"
                 loading="lazy"
               />
@@ -53,7 +53,7 @@ const LockerType = () => {
           <div className="xs:max-w-[520px] xs:aspect-[520/352] lg:max-w-[860px] 3xl:max-w-[1160px] 4xl:max-w-[1488px] ">
             <img
               alt="picture"
-              src="/images/modules-mobile/avtomat-1x.webp"
+              src="https://cdn.builder.io/api/v1/image/assets%2F72ae2a4d99034a3aa7809f652e4e761b%2Fd3c5231fe73a4327aa058cc3507b8b7c"
               className="w-full h-full object-cover"
               loading="lazy"
             />
